@@ -1,0 +1,6 @@
+{ ... }:
+{
+  programs.coolercontrol = {
+    enable = true;
+  };
+}

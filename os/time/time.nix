@@ -1,0 +1,6 @@
+{ ... }:
+{
+  time = {
+    timeZone = "Australia/Melbourne";
+  };
+}
